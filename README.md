@@ -10,6 +10,16 @@ app_port: 7860
 
 # The Humanizer Pipeline
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&amp;logo=gradio&amp;logoColor=white" alt="Gradio" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Transformers" /><br/>
+  <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=flat-square&amp;logo=mistralai&amp;logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="LaTeX" />
+</p>
+
 A Gradio app that scores a document sentence by sentence on the two signals AI-text detectors approximate — **perplexity** and **burstiness** — highlights the sentences that look machine-written, and rewrites them with minimal, controlled edits. Built for a hard constraint: the document is **LaTeX**, so a rewrite that breaks a formula, a citation or a technical term is worse than no rewrite at all.
 
 ## Table of contents
