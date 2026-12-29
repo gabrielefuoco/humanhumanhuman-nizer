@@ -1,5 +1,15 @@
 # The Humanizer Pipeline
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&amp;logo=gradio&amp;logoColor=white" alt="Gradio" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Transformers" /><br/>
+  <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=flat-square&amp;logo=mistralai&amp;logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" alt="LaTeX" />
+</p>
+
 Un'app Gradio che valuta un documento frase per frase sui due segnali che i rilevatori di testo AI approssimano — **perplexity** e **burstiness** — evidenzia le frasi che sembrano scritte da una macchina e le riscrive con modifiche minime e controllate. Costruita su un vincolo forte: il documento è **LaTeX**, quindi una riscrittura che rompe una formula, una citazione o un termine tecnico è peggio di nessuna riscrittura.
 
 ## Indice
